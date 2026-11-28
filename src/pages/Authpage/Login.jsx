@@ -1,9 +1,8 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Alert, AlertIcon, Button, Input, Link } from "@chakra-ui/react";
-import { useNavigate } from "react-router-dom";
 import useLogin from "../../hooks/useLogin";
 
-export default function Login({onAuth}) {
+export default function Login() {
 		// const navigate = useNavigate()
 		const { login, isLoading, error } = useLogin();
         const [email, setEmail] = useState("");

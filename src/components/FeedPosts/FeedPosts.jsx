@@ -4,13 +4,11 @@ import StoriesBar from "../Stories/StoriesBar"
 import GetAppBanner from "../NavBar/GetAppBanner"
 import { Link as RouterLink } from "react-router-dom"
 import { Button } from "@chakra-ui/react"
-import { useEffect, useState } from "react"
 import useGetFeedPosts from "../../hooks/useGetFeedPosts"
 
-export default function FeedPosts({authUser}) {
+export default function FeedPosts() {
     const { isLoading, posts }=useGetFeedPosts()
     // posts[0]&& console.log(posts)
-    const user=authUser.user?authUser.user:authUser
     // console.log(user)
     return (
         <Container maxW={'560px'} py={0} px={0}>

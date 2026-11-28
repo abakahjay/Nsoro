@@ -20,13 +20,9 @@ const useLikePost = (post) => {
 		try {
 			if(!isLiked){
 				// logged-in route: the backend takes who's liking from the token
-				const response =await API.patch(`/api/v1/nsoro/posts/${post?._id}/like`)
-				const dta = response.data
-				// console.log(dta)
+				await API.patch(`/api/v1/nsoro/posts/${post?._id}/like`)
 			}else {
-				const response =await API.patch(`/api/v1/nsoro/posts/${post?._id}/unlike`)
-				const dta = response.data
-				// console.log(dta)
+				await API.patch(`/api/v1/nsoro/posts/${post?._id}/unlike`)
 			}
 			setIsLiked(!isLiked);
 

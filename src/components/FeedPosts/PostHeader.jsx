@@ -5,7 +5,7 @@ import { timeAgo } from "../../utils/timeAgo";
 import useAuthStore from "../../store/useAuthStore";
 import ReportPost from "../ReportPost/ReportPost";
 
-const PostHeader = ({ post, creatorProfile,profileImageUrl,imageLoading }) => {
+const PostHeader = ({ post, creatorProfile,profileImageUrl }) => {
         const { handleFollowUser, isFollowing, isUpdating } = useFollowUser(post.createdBy);
         const UseAuth = useAuthStore((state) => state.user);
         let visitingAnotherProfileAndAuth = UseAuth &&creatorProfile && creatorProfile.username !== UseAuth.username

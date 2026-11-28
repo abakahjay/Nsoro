@@ -3,7 +3,7 @@ import { NavLink as RouterLink } from "react-router-dom";
 import { avatarUrl } from "../../utils/media";
 // import useAuthStore from "../../store/authStore";
 // let authUser;
-const ProfileLink = ({authUser,onLogout}) => {
+const ProfileLink = ({authUser}) => {
 	const user=authUser.user?authUser.user:authUser
 	const url = avatarUrl(user);
 	// const authUser = useAuthStore((state) => state.user);

@@ -1,11 +1,10 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ViewIcon, ViewOffIcon } from "@chakra-ui/icons";
 import { Alert, AlertIcon, Button, Input, InputGroup, InputRightElement, Text } from "@chakra-ui/react";
-import { useNavigate } from "react-router-dom";
 import useSignup from "../../hooks/useSignup";
 
 
-export default function Signup({ onAuth, needsConsent = false, onNeedConsent = () => {} }) {
+export default function Signup({ needsConsent = false, onNeedConsent = () => {} }) {
 		// const navigate = useNavigate();
         const [email, setEmail] = useState("");
         const [password, setPassword] = useState("");
