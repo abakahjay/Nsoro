@@ -211,3 +211,7 @@ The backend pushes every like, comment, follow and DM, plus welcome and sign-in 
 - Sign-up (email **and** Google) needs the "I'm 13 or older and agree to the Terms and Privacy Policy" checkbox (`pages/Authpage/AuthForm.jsx`, passed to `Signup` and `GoogleAuth` as `needsConsent`).
 - `/terms` and `/privacy` live in `pages/Legal/Legal.jsx`, routed **before** `/:username`. Keep them accurate when features change.
 - Reports: `components/ReportPost` (flag icon in `PostHeader` on other people's posts) posts to `/api/v1/nsoro/posts/:id/report`; admins review at `/admin/reports` (`pages/Admin/Reports.jsx`), where Remove post deletes it for everyone and closes its reports. This is the copyright takedown process; don't remove it.
+
+## Production hardening — continue here
+
+Audited 2026-11-28 (`PRODUCTION_AUDIT.md`): signed-in crawl 7/7 against the hardened backend, live CSP verified, npm audit 42→9, lint config fixed, robots/sitemap. Open: unused-var lint errors, no unit tests.

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /messages
+Disallow: /notifications
+Disallow: /settings/
+Disallow: /admin/
+
+Sitemap: https://nsoro-app.onrender.com/sitemap.xml
